@@ -119,6 +119,7 @@ Connect LLMs to prediction market data via the Model Context Protocol.
 - [fred-mcp-server](https://github.com/kablewy/fred-mcp-server) — FRED economic data for Claude/Cursor.
 - [mcp-fredapi](https://github.com/Jaldekoa/mcp-fredapi) — FRED API with series search and category browsing.
 - [imf-data-mcp](https://github.com/c-cf/imf-data-mcp) — IMF economic data via SDMX 3.0 API.
+- [pytheum-mcp](https://github.com/pytheum/pytheum-mcp) — Point-in-time prediction-market context API for AI agents. 4 tools route news/social/macro events to relevant Kalshi, Polymarket, and Manifold markets via api.pytheum.com. Install via `npx -y @pytheum/mcp` or `uvx pytheum-mcp`.
 
 ## CLI Tools
 
